@@ -1,6 +1,6 @@
 %global pypi_name pbr
 
-%bcond_with bootstrap
+%bcond_without bootstrap
 
 %if 0%{?fedora} || 0%{?rhel} > 7
 %global do_test 0
@@ -8,7 +8,7 @@
 
 Name:           python-%{pypi_name}
 Version:        5.5.1
-Release:        2%{?dist}
+Release:        0.2%{?dist}
 Summary:        Python Build Reasonableness
 
 License:        ASL 2.0
