@@ -10,7 +10,7 @@
 %endif
 
 Name:           python-%{pypi_name}
-Version:        5.9.0
+Version:        5.10.0
 Release:        1%{?dist}
 Summary:        Python Build Reasonableness
 
@@ -106,6 +106,9 @@ stestr run -E 'test_requirement_parsing|test_pep_517_support'
 %{python3_sitelib}/%{pypi_name}/
 
 %changelog
+* Wed Aug 17 2022 Joel Capitao <jcapitao@redhat.com> - 5.10.0-1
+- Update to 5.10.0. Fixes rhbz#2117702
+
 * Sat Jul 23 2022 Maxwell G <gotmax@e.email> - 5.9.0-1
 - Update to 5.9.0. Fixes rhbz#2020182.
 - Re-enable unit tests
